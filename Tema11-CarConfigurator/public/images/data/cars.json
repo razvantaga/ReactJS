@@ -1,0 +1,694 @@
+[
+  {
+    "type": "Mercedes",
+    "logoImgPath": "../images/mercedes.png",
+    "models": [
+      {
+        "model": "S Class",
+        "modelImgPath": "../images/s-class.jpg",
+        "packages": {
+          "basic": {
+            "basePrice": 50000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 3000 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "blue", "price": 500 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 },
+              { "type": "din otel", "price": 700 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1500 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 }
+            ]
+          },
+          "standard": {
+            "basePrice": 60000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 2500 },
+              { "type": "H", "price": 5000 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "blue", "price": 400 },
+              { "type": "red", "price": 600 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 },
+              { "type": "din otel", "price": 600 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1200 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 }
+            ]
+          },
+          "premium": {
+            "basePrice": 75000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 2000 },
+              { "type": "H", "price": 4500 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "black", "price": 800 },
+              { "type": "red", "price": 700 }
+            ],
+            "wheels": [
+              { "type": "din otel", "price": 0 },
+              { "type": "din fibra de carbon", "price": 2000 }
+            ],
+            "tapiterie": [
+              { "type": "piele", "price": 0 },
+              { "type": "piele premium", "price": 2000 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 },
+              { "type": "pilot automat", "price": 1500 },
+              { "type": "sound system premium", "price": 1800 }
+            ]
+          }
+        }
+      },
+      {
+        "model": "GLA",
+        "modelImgPath": "../images/gla.jpg",
+        "packages": {
+          "basic": {
+            "basePrice": 40000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 2500 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "grey", "price": 500 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 },
+              { "type": "din otel", "price": 600 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1200 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 }
+            ]
+          },
+          "standard": {
+            "basePrice": 48000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 2000 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "black", "price": 700 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 },
+              { "type": "sport", "price": 1000 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1000 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 }
+            ]
+          },
+          "premium": {
+            "basePrice": 60000,
+            "motor": [
+              { "type": "V", "price": 0 },
+              { "type": "H", "price": 4000 }
+            ],
+            "colors": [
+              { "type": "black", "price": 0 },
+              { "type": "red", "price": 600 }
+            ],
+            "wheels": [
+              { "type": "sport", "price": 0 },
+              { "type": "carbon", "price": 2000 }
+            ],
+            "tapiterie": [
+              { "type": "piele", "price": 0 },
+              { "type": "piele premium", "price": 1500 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 },
+              { "type": "pilot automat", "price": 1500 },
+              { "type": "sound system premium", "price": 1800 }
+            ]
+          }
+        }
+      },
+      {
+        "model": "C Class",
+        "modelImgPath": "../images/c-class.jpg",
+        "packages": {
+          "basic": {
+            "basePrice": 30000,
+            "motor": [
+              { "type": "U", "price": 0 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 }
+            ],
+            "wheels": [
+              { "type": "din otel", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 }
+            ]
+          },
+          "standard": {
+            "basePrice": 36000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 2000 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "blue", "price": 400 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1000 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 }
+            ]
+          },
+          "premium": {
+            "basePrice": 45000,
+            "motor": [
+              { "type": "V", "price": 0 },
+              { "type": "H", "price": 3500 }
+            ],
+            "colors": [
+              { "type": "black", "price": 0 },
+              { "type": "red", "price": 500 }
+            ],
+            "wheels": [
+              { "type": "sport", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "piele", "price": 0 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 },
+              { "type": "pilot automat", "price": 1500 },
+              { "type": "sound system premium", "price": 1800 }
+            ]
+          }
+        }
+      }
+    ]
+  },
+
+  {
+    "type": "Audi",
+    "logoImgPath": "../images/audi.webp",
+    "models": [
+      {
+        "model": "A8",
+        "modelImgPath": "../images/audi-a8.webp",
+        "packages": {
+          "basic": {
+            "basePrice": 52000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 3200 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "grey", "price": 600 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 },
+              { "type": "din otel", "price": 700 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1400 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 }
+            ]
+          },
+          "standard": {
+            "basePrice": 62000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 2800 },
+              { "type": "H", "price": 5200 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "black", "price": 800 },
+              { "type": "blue", "price": 600 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 },
+              { "type": "sport", "price": 1200 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1300 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 }
+            ]
+          },
+          "premium": {
+            "basePrice": 78000,
+            "motor": [
+              { "type": "V", "price": 0 },
+              { "type": "H", "price": 4500 }
+            ],
+            "colors": [
+              { "type": "black", "price": 0 },
+              { "type": "red", "price": 700 }
+            ],
+            "wheels": [
+              { "type": "sport", "price": 0 },
+              { "type": "carbon", "price": 2200 }
+            ],
+            "tapiterie": [
+              { "type": "piele", "price": 0 },
+              { "type": "piele premium", "price": 2000 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 },
+              { "type": "pilot automat", "price": 1500 },
+              { "type": "sound system premium", "price": 1800 }
+            ]
+          }
+        }
+      },
+      {
+        "model": "Q6",
+        "modelImgPath": "../images/audi-q6.png",
+        "packages": {
+          "basic": {
+            "basePrice": 42000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 2500 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "grey", "price": 500 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1200 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 }
+            ]
+          },
+          "standard": {
+            "basePrice": 50000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 2200 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "black", "price": 700 }
+            ],
+            "wheels": [
+              { "type": "sport", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1000 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 }
+            ]
+          },
+          "premium": {
+            "basePrice": 62000,
+            "motor": [
+              { "type": "V", "price": 0 },
+              { "type": "H", "price": 4000 }
+            ],
+            "colors": [
+              { "type": "black", "price": 0 },
+              { "type": "blue", "price": 600 }
+            ],
+            "wheels": [
+              { "type": "sport", "price": 0 },
+              { "type": "carbon", "price": 2000 }
+            ],
+            "tapiterie": [
+              { "type": "piele", "price": 0 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 },
+              { "type": "pilot automat", "price": 1500 },
+              { "type": "sound system premium", "price": 1800 }
+            ]
+          }
+        }
+      },
+      {
+        "model": "RS7",
+        "modelImgPath": "../images/audi-rs7.webp",
+        "packages": {
+          "basic": {
+            "basePrice": 32000,
+            "motor": [
+              { "type": "U", "price": 0 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 }
+            ],
+            "wheels": [
+              { "type": "din otel", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 }
+            ]
+          },
+          "standard": {
+            "basePrice": 38000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 2000 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "grey", "price": 400 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 900 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 }
+            ]
+          },
+          "premium": {
+            "basePrice": 46000,
+            "motor": [
+              { "type": "V", "price": 0 },
+              { "type": "H", "price": 3500 }
+            ],
+            "colors": [
+              { "type": "black", "price": 0 },
+              { "type": "red", "price": 500 }
+            ],
+            "wheels": [
+              { "type": "sport", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "piele", "price": 0 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 },
+              { "type": "pilot automat", "price": 1500 },
+              { "type": "sound system premium", "price": 1800 }
+            ]
+          }
+        }
+      }
+    ]
+  },
+
+  {
+    "type": "BMW",
+    "logoImgPath": "../images/bmw.png",
+    "models": [
+      {
+        "model": "I7",
+        "modelImgPath": "../images/bmw-i7.webp",
+        "packages": {
+          "basic": {
+            "basePrice": 55000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 3500 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "grey", "price": 600 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1500 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 900 }
+            ]
+          },
+          "standard": {
+            "basePrice": 65000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 3000 },
+              { "type": "H", "price": 5500 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "black", "price": 800 }
+            ],
+            "wheels": [
+              { "type": "sport", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1300 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 }
+            ]
+          },
+          "premium": {
+            "basePrice": 82000,
+            "motor": [
+              { "type": "V", "price": 0 },
+              { "type": "H", "price": 4500 }
+            ],
+            "colors": [
+              { "type": "black", "price": 0 },
+              { "type": "blue", "price": 700 }
+            ],
+            "wheels": [
+              { "type": "sport", "price": 0 },
+              { "type": "carbon", "price": 2300 }
+            ],
+            "tapiterie": [
+              { "type": "piele", "price": 0 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 },
+              { "type": "pilot automat", "price": 1500 },
+              { "type": "sound system premium", "price": 1800 }
+            ]
+          }
+        }
+      },
+      {
+        "model": "M5",
+        "modelImgPath": "../images/bmw-m5.png",
+        "packages": {
+          "basic": {
+            "basePrice": 43000,
+            "motor": [
+              { "type": "U", "price": 0 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 }
+            ]
+          },
+          "standard": {
+            "basePrice": 51000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 2200 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "black", "price": 700 }
+            ],
+            "wheels": [
+              { "type": "sport", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 1000 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 }
+            ]
+          },
+          "premium": {
+            "basePrice": 63000,
+            "motor": [
+              { "type": "V", "price": 0 },
+              { "type": "H", "price": 4000 }
+            ],
+            "colors": [
+              { "type": "black", "price": 0 }
+            ],
+            "wheels": [
+              { "type": "sport", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "piele", "price": 0 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 },
+              { "type": "pilot automat", "price": 1500 },
+              { "type": "sound system premium", "price": 1800 }
+            ]
+          }
+        }
+      },
+      {
+        "model": "X5",
+        "modelImgPath": "../images/bmw-x5.webp",
+        "packages": {
+          "basic": {
+            "basePrice": 33000,
+            "motor": [
+              { "type": "U", "price": 0 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 }
+            ],
+            "wheels": [
+              { "type": "din otel", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 }
+            ]
+          },
+          "standard": {
+            "basePrice": 39000,
+            "motor": [
+              { "type": "U", "price": 0 },
+              { "type": "V", "price": 2000 }
+            ],
+            "colors": [
+              { "type": "white", "price": 0 },
+              { "type": "grey", "price": 400 }
+            ],
+            "wheels": [
+              { "type": "din aliaj", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "textil", "price": 0 },
+              { "type": "piele", "price": 900 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 }
+            ]
+          },
+          "premium": {
+            "basePrice": 47000,
+            "motor": [
+              { "type": "V", "price": 0 }
+            ],
+            "colors": [
+              { "type": "black", "price": 0 }
+            ],
+            "wheels": [
+              { "type": "sport", "price": 0 }
+            ],
+            "tapiterie": [
+              { "type": "piele", "price": 0 }
+            ],
+            "extraOptions": [
+              { "type": "camera marsarier", "price": 800 },
+              { "type": "navigatie", "price": 1000 },
+              { "type": "senzori parcare", "price": 700 },
+              { "type": "pilot automat", "price": 1500 },
+              { "type": "sound system premium", "price": 1800 }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

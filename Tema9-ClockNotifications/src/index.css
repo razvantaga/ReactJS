@@ -1,0 +1,422 @@
+body {
+    margin: 0;
+}
+
+body main {
+    background-image: url('../images/bg.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+body main section {
+    position: initial;
+    height: 100%;
+}
+
+body main section .content {
+    position: relative;
+    top: 10%;
+    text-align: center;
+    padding: 0 50px;
+}
+
+body main section .content .wrapper {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 40px;
+}
+
+body main section .content .wrapper .activities-wrapper {
+    position: relative;
+    transform: translate(-305px, 150%);
+    left: -50px;
+    transition: all ease-in-out 0.3s;
+}
+
+body main section .content .wrapper .activities-wrapper ul {
+    margin: 0;
+    padding: 20px;
+    list-style: none;
+    background-color: #333;
+    position: absolute;
+    transform: translateY(10%);
+    transition: all ease-in-out 0.3s;
+    width: 305px;
+    height: 225px;
+    overflow-y: scroll;
+}
+
+body main section .content .wrapper .activities-wrapper ul li {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #fff;
+}
+
+body main section .content .wrapper .activities-wrapper ul li:last-child {
+    border-bottom: none;
+}
+
+body main section .content .wrapper .activities-wrapper ul li p {
+    margin: 0;
+    color: #fff;
+    font-size: 18px;
+    line-height: 1;
+    font-weight: 400;
+    padding: 10px 0;
+}
+
+body main section .content .wrapper .activities-wrapper ul li div {
+    align-self: center;
+}
+
+body main section .content .wrapper .activities-wrapper ul li div a {
+    margin-right: 5px;
+    position: initial;
+    font-size: 16px;
+    padding: 0;
+    letter-spacing: 0;
+}
+
+body main section .content .wrapper .activities-wrapper ul li div a:last-child {
+    margin-right: 0;
+}
+
+body main section .content .wrapper .activities-wrapper > a {
+    position: absolute;
+    top: 53%;
+    left: 245px;
+    transform: translateY(-50%) rotate(90deg);
+    font-size: 30px;
+    background-color: #333;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #fff;
+    padding: 2px 20px;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    transition: all ease-in-out 0.3s;
+}
+
+body main section .content .wrapper .activities-wrapper.active {
+    transform: translate(0px, 150%);
+    transition: all ease-in-out 0.3s;
+}
+
+body main section .content .wrapper .clock-wrapper {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    width: 260px;
+    height: 260px;
+}
+
+body main section .content .wrapper .clock-wrapper > div {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 200px;
+    transform: translate(-50%, -50%) rotate(0deg);
+}
+
+body main section .content > a {
+    font-size: 30px;
+    background-color: #333;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #fff;
+    padding: 2px 20px;
+    border-radius: 5px;
+}
+
+body main .modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+body main .modal .modal-dialog {
+    width: 600px;
+    margin: 0;
+}
+
+body main .modal .modal-dialog .modal-content {
+    border-radius: 5px;
+    position: relative;
+    background-color: #C6BE9E;
+    text-align: center;
+    padding: 15px 20px;
+}
+
+body main .modal .modal-dialog .modal-content button[type="button"] {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+}
+
+body main .modal .modal-dialog .modal-content button[type="button"].close {
+    float: right;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #000;
+    text-shadow: 0 1px 0 #fff;
+    opacity: .5;
+    border: none;
+    background-color: transparent;
+}
+
+body main .modal .modal-dialog .modal-content h2 {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28px;
+    color: #333;
+}
+
+body main .modal .modal-dialog .modal-content p {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 22px;
+    color: #333;
+    text-align: left;
+    padding: 20px 0 30px 0;
+}
+
+body main .modal .modal-dialog .modal-content a {
+    text-decoration: none;
+    font-size: 20px;
+    background-color: #333;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #fff;
+    padding: 5px 20px;
+    border-radius: 5px;
+    border: none;
+}
+
+body main .modal .modal-dialog .modal-content form {
+    text-align: left;
+}
+
+body main .modal .modal-dialog .modal-content form .activity-inputs {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+
+body main .modal .modal-dialog .modal-content form .activity-inputs .form-group {
+    padding: 0;
+    width: calc(50% - 10px);
+}
+
+body main .modal .modal-dialog .modal-content form .activity-inputs .form-group input {
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    padding: 10px;
+    height: 34px;
+    font-style: italic;
+    color: #000;
+    background-color: #888;
+    border-radius: 5px;
+    font-weight: 400;
+}
+
+body main .modal .modal-dialog .modal-content form .activity-inputs .form-group input::placeholder,
+body main .modal .modal-dialog .modal-content form .activity-inputs .form-group input:focus,
+body main .modal .modal-dialog .modal-content form .form-group textarea::placeholder,
+body main .modal .modal-dialog .modal-content form .form-group textarea:focus {
+    color: #000;
+}
+
+body main .modal .modal-dialog .modal-content form .activity-inputs .form-group .error,
+body main .modal .modal-dialog .modal-content form .form-group .error {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 5px;
+    color: #b42318;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+body main .modal .modal-dialog .modal-content form .form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    padding: 10px;
+    height: 58px;
+    font-style: italic;
+    background-color: #888;
+    border-radius: 5px;
+    font-weight: 400;
+}
+
+body main .modal .modal-dialog .modal-content form button[type="submit"] {
+    font-size: 20px;
+    background-color: #333;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #fff;
+    padding: 5px 20px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 15px;
+}
+
+body main .modal .modal-dialog .modal-content form button[type="submit"]#submitBtnAdd {
+    display: block;
+}
+
+body main .modal .modal-dialog .modal-content form button[type="submit"]#submitBtnEdit {
+    display: none;
+}
+
+@media (min-width: 576px) {
+    body main section .content .wrapper .activities-wrapper {
+        transform: translate(-415px, 150%);
+    }
+
+    body main section .content .wrapper .activities-wrapper.active {
+        transform: translate(-108px, 150%);
+    }
+}
+
+@media (min-width: 768px) {
+    body main section .content {
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    body main section .content .wrapper {
+        padding: 100px 0;
+        justify-content: space-between;
+    }
+
+    body main section .content .wrapper .activities-wrapper {
+        transform: translate(-310px, 10%);
+    }
+
+    body main section .content .wrapper .activities-wrapper.active {
+        transform: translate(0px, 10%);
+    }
+
+    body main section .content .wrapper .activities-wrapper > a {
+        transform: translateY(-50%) rotate(90deg);
+        top: 45%;
+    }
+
+    body main section .content .wrapper .clock-wrapper {
+        height: 300px;
+        width: 300px;
+    }
+
+    body main section .content .wrapper .clock-wrapper > div {
+        width: 22px;
+        height: 250px;
+    }
+}
+
+@media (min-width: 992px) {
+    body main section .content .wrapper .activities-wrapper {
+        transform: translate(-350px, 15%);
+    }
+
+    body main section .content .wrapper .activities-wrapper.active {
+        transform: translate(0px, 15%);
+    }
+
+    body main section .content .wrapper .activities-wrapper ul {
+        width: 313px;
+    }
+
+    body main section .content .wrapper .activities-wrapper > a {
+        top: 42%;
+        left: 288px;
+    }
+
+    body main section .content .wrapper .clock-wrapper {
+        height: 360px;
+        width: 360px;
+    }
+}
+
+@media (min-width: 1200px) {
+    body main section .content .wrapper {
+        padding-top: 0;
+        padding-bottom: 100px;
+    }
+
+    body main section .content .wrapper .activities-wrapper {
+        transform: translate(-350px, 30%);
+    }
+
+    body main section .content .wrapper .activities-wrapper.active {
+        transform: translate(0px, 30%);
+    }
+
+    body main section .content .wrapper .activities-wrapper ul li div a {
+        margin-right: 15px;
+    }
+
+    body main section .content .wrapper .activities-wrapper ul li div a:last-child {
+        margin-right: 0;
+    }
+
+    body main section .content .wrapper .activities-wrapper > a {
+        top: 40%;
+    }
+
+    body main section .content .wrapper .clock-wrapper > div {
+        width: 25px;
+        height: 35vh;
+    }
+}
+
+@media (min-width: 1500px) {
+    body main section .content .wrapper .activities-wrapper {
+        transform: translate(-350px, 40%);
+    }
+
+    body main section .content .wrapper .activities-wrapper.active {
+        transform: translate(0px, 40%);
+    }
+
+    body main section .content .wrapper .activities-wrapper > a {
+        top: 30%;
+    }
+
+    body main section .content .wrapper .clock-wrapper > div {
+        width: 35px;
+        height: 100%;
+    }
+
+    body main section .content .wrapper .clock-wrapper > div:nth-child(2) {
+        height: 100%;
+        width: 32px;
+    }
+}
+
+@media (min-width: 1700px) {
+    body main section .content .wrapper .clock-wrapper {
+        height: 500px;
+        width: 500px;
+        transform: translateX(-25%);
+    }
+}

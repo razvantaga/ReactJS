@@ -1,0 +1,455 @@
+[
+    {
+        "id": 1,
+        "name": "Audi A5 Sportback",
+        "price": 54890,
+        "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80",
+        "type": "compact",
+        "packages": [
+            {
+                "id": 1,
+                "name": "S line",
+                "price": 5000
+            },
+            {
+                "id": 2,
+                "name": "S line Competition",
+                "price": 7000
+            },
+            {
+                "id": 3,
+                "name": "S line Competition Plus",
+                "price": 10000
+            }
+        ],
+        "engines": [
+            {
+                "id": 1,
+                "name": "2.0 TFSI quattro",
+                "price": 0,
+                "description": "Motor pe benzină de 2,0 litri, cu tracțiune quattro pentru stabilitate în orice condiții."
+            },
+            {
+                "id": 2,
+                "name": "3.0 TFSI quattro",
+                "price": 5000,
+                "description": "Motor V6 pe benzină care oferă accelerații puternice și tracțiune integrală quattro."
+            },
+            {
+                "id": 3,
+                "name": "2.0 TDI quattro",
+                "price": 2000,
+                "description": "Motor diesel eficient de 2,0 litri, potrivit pentru drumuri lungi și echipat cu quattro."
+            }
+        ],
+        "colors": [
+            {
+                "id": 1,
+                "name": "Navarra Blue",
+                "price": 0,
+                "bg": "bg-blue-950",
+                "description": "Albastrul Navarra adaugă exteriorului o nuanță profundă, cu un caracter elegant și distinctiv."
+            },
+            {
+                "id": 2,
+                "name": "Mythos Black",
+                "price": 1000,
+                "bg": "bg-slate-950",
+                "description": "Negrul Mythos oferă caroseriei un aspect sobru și pune în valoare liniile modelului."
+            },
+            {
+                "id": 3,
+                "name": "Floret Silver",
+                "price": 500,
+                "bg": "bg-slate-500",
+                "description": "Argintiul Floret evidențiază formele caroseriei printr-un finisaj metalizat discret."
+            }
+        ],
+        "wheels": [
+            {
+                "id": 1,
+                "name": "Jante aliaj 19\"",
+                "price": 0,
+                "description": "Jantele de 19 inch echilibrează confortul la rulare cu un aspect sportiv."
+            },
+            {
+                "id": 2,
+                "name": "Jante aliaj 20\"",
+                "price": 1500,
+                "description": "Jantele de 20 inch accentuează prezența mașinii și oferă un răspuns precis în viraje."
+            },
+            {
+                "id": 3,
+                "name": "Jante aliaj 21\"",
+                "price": 3000,
+                "description": "Jantele de 21 inch completează silueta cu o notă îndrăzneață și sportivă."
+            }
+        ],
+        "interiors": [
+            {
+                "id": 1,
+                "name": "Piele Valcona",
+                "price": 0,
+                "description": "Pielea Valcona creează o ambianță rafinată și confortabilă pentru călătoriile de zi cu zi."
+            },
+            {
+                "id": 2,
+                "name": "Piele Nappa",
+                "price": 2000,
+                "description": "Pielea Nappa aduce o textură moale și un nivel superior de rafinament în habitaclu."
+            },
+            {
+                "id": 3,
+                "name": "Piele Alcantara",
+                "price": 1500,
+                "description": "Alcantara oferă interiorului o atingere sportivă și o suprafață plăcută la contact."
+            }
+        ],
+        "extras": [
+            {
+                "id": 1,
+                "name": "Pachet Tehnlogic",
+                "category": "Tehnologie",
+                "price": 2000,
+                "description": "Pachetul reunește funcții tehnologice utile pentru o experiență conectată la bord."
+            },
+            {
+                "id": 2,
+                "name": "Pachet Comfort",
+                "category": "Confort",
+                "price": 1500,
+                "description": "Dotările de confort fac fiecare deplasare mai relaxantă pentru șofer și pasageri."
+            },
+            {
+                "id": 3,
+                "name": "Pachet Design",
+                "category": "Stil & protecție",
+                "price": 3000,
+                "description": "Elementele de design personalizează aspectul mașinii și protejează finisajele."
+            },
+            {
+                "id": 4,
+                "name": "Pachet Safety",
+                "category": "Stil & protecție",
+                "price": 1800,
+                "description": "Sistemele de siguranță oferă suport suplimentar și mai multă încredere la drum."
+            },
+            {
+                "id": 5,
+                "name": "Pachet Winter",
+                "category": "Confort",
+                "price": 1200,
+                "description": "Dotările pentru sezonul rece sporesc confortul atunci când temperaturile scad."
+            },
+            {
+                "id": 6,
+                "name": "Sistem audio Premium",
+                "category": "Tehnologie",
+                "price": 2200,
+                "description": "Sistemul audio Premium redă muzica cu claritate și detalii bogate în întregul habitaclu."
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "BMW 3 Series Sedan",
+        "price": 61350,
+        "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80",
+        "type": "sedan",
+        "packages": [
+            {
+                "id": 1,
+                "name": "M Sport",
+                "price": 6000
+            },
+            {
+                "id": 2,
+                "name": "M Sport Pro",
+                "price": 9000
+            },
+            {
+                "id": 3,
+                "name": "Luxury Line",
+                "price": 7500
+            }
+        ],
+        "engines": [
+            {
+                "id": 1,
+                "name": "320i",
+                "price": 0,
+                "description": "Motorul 320i pe benzină oferă o combinație echilibrată între agilitate și eficiență."
+            },
+            {
+                "id": 2,
+                "name": "330i xDrive",
+                "price": 5500,
+                "description": "330i xDrive adaugă putere și tracțiune integrală pentru control sigur în orice anotimp."
+            },
+            {
+                "id": 3,
+                "name": "M340i",
+                "price": 12000,
+                "description": "M340i oferă performanțe sportive și o accelerație energică pentru fiecare deplasare."
+            }
+        ],
+        "colors": [
+            {
+                "id": 1,
+                "name": "Alpine White",
+                "price": 0,
+                "bg": "bg-slate-100",
+                "description": "Albul Alpine păstrează un aspect curat și luminos, potrivit liniilor precise ale sedanului."
+            },
+            {
+                "id": 2,
+                "name": "Black Sapphire",
+                "price": 1200,
+                "bg": "bg-slate-950",
+                "description": "Negrul Sapphire oferă un finisaj intens care subliniază caracterul elegant al mașinii."
+            },
+            {
+                "id": 3,
+                "name": "Portimao Blue",
+                "price": 800,
+                "bg": "bg-blue-900",
+                "description": "Albastrul Portimao aduce o notă vibrantă și sportivă exteriorului."
+            }
+        ],
+        "wheels": [
+            {
+                "id": 1,
+                "name": "Jante 18\"",
+                "price": 0,
+                "description": "Jantele de 18 inch oferă un rulaj confortabil și păstrează un aspect echilibrat."
+            },
+            {
+                "id": 2,
+                "name": "Jante 19\"",
+                "price": 1800,
+                "description": "Jantele de 19 inch completează designul sportiv și oferă un plus de stabilitate."
+            },
+            {
+                "id": 3,
+                "name": "Jante 20\"",
+                "price": 3200,
+                "description": "Jantele de 20 inch accentuează prezența dinamică a mașinii și răspunsul precis."
+            }
+        ],
+        "interiors": [
+            {
+                "id": 1,
+                "name": "Leather Vernasca",
+                "price": 0,
+                "description": "Pielea Vernasca îmbină rezistența cu o textură plăcută, potrivită utilizării zilnice."
+            },
+            {
+                "id": 2,
+                "name": "Merino Leather",
+                "price": 2400,
+                "description": "Pielea Merino oferă o senzație moale și un finisaj premium în habitaclu."
+            },
+            {
+                "id": 3,
+                "name": "Alcantara",
+                "price": 1800,
+                "description": "Alcantara adaugă interiorului o atmosferă sportivă și o textură distinctă."
+            }
+        ],
+        "extras": [
+            {
+                "id": 1,
+                "name": "Driver Assistance",
+                "category": "Asistență",
+                "price": 2200,
+                "description": "Funcțiile de asistență sprijină șoferul și sporesc confortul în traficul de zi cu zi."
+            },
+            {
+                "id": 2,
+                "name": "Comfort Pack",
+                "category": "Confort & audio",
+                "price": 1600,
+                "description": "Pachetul aduce dotări de confort și audio pentru o călătorie mai plăcută."
+            },
+            {
+                "id": 3,
+                "name": "Ultimate Pack",
+                "category": "Sport",
+                "price": 3400,
+                "description": "Pachetul Ultimate accentuează caracterul sportiv și dinamica modelului."
+            },
+            {
+                "id": 4,
+                "name": "Parking Assistant Plus",
+                "category": "Asistență",
+                "price": 1900,
+                "description": "Asistentul de parcare facilitează manevrele și ajută la gestionarea spațiilor înguste."
+            },
+            {
+                "id": 5,
+                "name": "Harman Kardon Sound System",
+                "category": "Confort & audio",
+                "price": 1600,
+                "description": "Sistemul Harman Kardon oferă un sunet clar și echilibrat pentru toți ocupanții."
+            },
+            {
+                "id": 6,
+                "name": "M Sport Differential",
+                "category": "Sport",
+                "price": 2500,
+                "description": "Diferențialul M Sport îmbunătățește transferul de putere și controlul în viraje."
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Mercedes C-Class",
+        "price": 58600,
+        "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80",
+        "type": "sedan",
+        "packages": [
+            {
+                "id": 1,
+                "name": "Avantgarde",
+                "price": 5200
+            },
+            {
+                "id": 2,
+                "name": "AMG Line",
+                "price": 7800
+            },
+            {
+                "id": 3,
+                "name": "Exclusive",
+                "price": 9800
+            }
+        ],
+        "engines": [
+            {
+                "id": 1,
+                "name": "C 200",
+                "price": 0,
+                "description": "C 200 oferă o rulare lină și eficientă, potrivită atât orașului, cât și drumurilor lungi."
+            },
+            {
+                "id": 2,
+                "name": "C 300 4MATIC",
+                "price": 6200,
+                "description": "C 300 4MATIC combină performanța suplimentară cu tracțiunea integrală pentru aderență sigură."
+            },
+            {
+                "id": 3,
+                "name": "C 350e",
+                "price": 8600,
+                "description": "C 350e folosește propulsia plug-in hybrid pentru deplasări eficiente și răspuns prompt."
+            }
+        ],
+        "colors": [
+            {
+                "id": 1,
+                "name": "Obsidian Black",
+                "price": 0,
+                "bg": "bg-slate-950",
+                "description": "Negrul Obsidian conferă caroseriei o prezență elegantă și pune în evidență detaliile cromate."
+            },
+            {
+                "id": 2,
+                "name": "Polar White",
+                "price": 700,
+                "bg": "bg-slate-100",
+                "description": "Albul Polar luminează exteriorul și evidențiază formele fluide ale modelului."
+            },
+            {
+                "id": 3,
+                "name": "Diamond Silver",
+                "price": 900,
+                "bg": "bg-slate-400",
+                "description": "Argintiul Diamond oferă un finisaj metalizat elegant, cu reflexii subtile."
+            }
+        ],
+        "wheels": [
+            {
+                "id": 1,
+                "name": "Jante 17\"",
+                "price": 0,
+                "description": "Jantele de 17 inch prioritizează confortul și o rulare lină în utilizarea zilnică."
+            },
+            {
+                "id": 2,
+                "name": "Jante 18\"",
+                "price": 1600,
+                "description": "Jantele de 18 inch oferă un echilibru între confort și o ținută de drum precisă."
+            },
+            {
+                "id": 3,
+                "name": "Jante 19\"",
+                "price": 3000,
+                "description": "Jantele de 19 inch subliniază stilul dinamic și elegant al Clasei C."
+            }
+        ],
+        "interiors": [
+            {
+                "id": 1,
+                "name": "Artico",
+                "price": 0,
+                "description": "Artico oferă o suprafață practică și plăcută, cu aspectul îngrijit al unui interior premium."
+            },
+            {
+                "id": 2,
+                "name": "Nappa Leather",
+                "price": 2200,
+                "description": "Pielea Nappa adaugă finețe și o senzație de lux la fiecare atingere."
+            },
+            {
+                "id": 3,
+                "name": "Premium Design",
+                "price": 2600,
+                "description": "Designul Premium combină materiale atent alese pentru o ambianță distinctivă în cabină."
+            }
+        ],
+        "extras": [
+            {
+                "id": 1,
+                "name": "Parking Package",
+                "category": "Asistență",
+                "price": 1800,
+                "description": "Pachetul de parcare ajută la efectuarea manevrelor în spații limitate."
+            },
+            {
+                "id": 2,
+                "name": "Night Package",
+                "category": "Stil",
+                "price": 2400,
+                "description": "Pachetul Night adaugă accente întunecate pentru un aspect exterior mai expresiv."
+            },
+            {
+                "id": 3,
+                "name": "Premium Plus",
+                "category": "Stil",
+                "price": 3900,
+                "description": "Premium Plus reunește finisaje și dotări superioare pentru o experiență exclusivistă."
+            },
+            {
+                "id": 4,
+                "name": "Driving Assistance Package",
+                "category": "Asistență",
+                "price": 2100,
+                "description": "Sistemele de asistență contribuie la o conducere mai relaxată și mai bine controlată."
+            },
+            {
+                "id": 5,
+                "name": "Burmester Sound System",
+                "category": "Confort & sezonier",
+                "price": 1800,
+                "description": "Sistemul Burmester redă un sunet bogat, cu detalii clare în întregul habitaclu."
+            },
+            {
+                "id": 6,
+                "name": "Winter Package",
+                "category": "Confort & sezonier",
+                "price": 1300,
+                "description": "Pachetul de iarnă aduce dotări dedicate confortului în zilele reci."
+            }
+        ]
+    }
+]

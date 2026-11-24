@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.square {
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    font-size: 2em;
+    border-radius: 5px;
+}

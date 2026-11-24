@@ -1,0 +1,355 @@
+@import "tailwindcss";
+@import '@fortawesome/fontawesome-free/css/all.min.css';
+
+main {
+    background-image: url('../images/main-bg.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 136vh;
+}
+
+@media (min-width: 1200px) {
+    main {
+        height: 100vh;
+    }
+}
+
+.menu {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 250px;
+}
+
+.menu .item {
+    background-image: url('../images/item-bg.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 70px;
+    height: auto;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.menu .item a {
+    font-size: 35px;
+    text-decoration: none;
+    color: #686f0b;
+}
+
+section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+section .heading {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    section .heading {
+        flex-direction: row;
+        gap: 30px;
+        padding-bottom: 20px;
+    }
+}
+
+@media (min-width: 1200px) {
+    section .heading {
+        padding-bottom: 50px;
+    }
+}
+
+section .heading p {
+    font-size: 38px;
+    color: #df8415;
+    font-weight: 400;
+    font-family: "Merienda";
+    text-align: center;
+}
+
+section .heading p:last-child {
+    padding-right: 0;
+}
+
+@media (min-width: 768px) {
+    section .container.cards4 {
+        max-width: 350px;
+    }
+
+    section .container.cards6 {
+        max-width: 550px;
+    }
+
+    section .container.cards8 {
+        max-width: 600px;
+    }
+
+    section .container.cards10 {
+        max-width: 550px;
+    }
+
+    section .container.cards12 {
+        max-width: 550px;
+    }
+}
+
+@media (min-width: 1200px) {
+    section .container.cards4 {
+        max-width: 500px;
+    }
+
+    section .container.cards8 {
+        max-width: 720px;
+    }
+
+    section .container.cards10 {
+        max-width: 900px;
+    }
+
+    section .container.cards12 {
+        max-width: 1130px;
+        padding-left: 60px;
+    }
+}
+
+@media (min-width: 1700px) {
+    section .container.cards4 {
+        max-width: 500px;
+    }
+    
+    section .container.cards6 {
+        max-width: 900px;
+    }
+
+    section .container.cards8 {
+        max-width: 1080px;
+    }
+
+    section .container.cards10 {
+        max-width: 1350px;
+    }
+
+    section .container.cards12 {
+        max-width: 1630px;
+        padding-left: 0;
+    }
+}
+
+section .container .row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+section .container .row .card {
+    padding-bottom: 20px;
+    border-radius: 50px;
+    transition: all ease-in-out 0.3s;
+    background-color: transparent;
+    border: none;
+    width: 140px;
+}
+
+@media(min-width: 1200px) {
+    section .container .row .card {
+        width: 150px;
+    }
+}
+
+@media(min-width: 1500px) {
+    section .container .row .card {
+        width: 240px;
+    }
+}
+
+section .container .row .card.active {
+    transition: all ease-in-out 0.3s;
+    transform: rotateY(180deg);
+}
+
+section .container .row .card.active img:first-child {
+    display: none;
+}
+
+section .container .row .card.active img:last-child {
+    display: block;
+}
+
+section .container .row .card img {
+    height: auto;
+    box-shadow: 10px 10px 12px 5px rgba(0, 0, 0, 0.2);
+    border-radius: 30px;
+    width: 100%;
+}
+
+section .container .row .card img:first-child {
+    display: block;
+}
+
+section .container .row .card img:last-child {
+    display: none;
+    background-color: #fff;
+}
+
+section .container a {
+    font-size: 24px;
+    color: #bae8f8;
+    font-weight: 400;
+    font-family: "Merienda";
+    text-align: center;
+    background-color: #df8415;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin: 0 auto;
+    max-width: 250px;
+    display: inline-block;
+}
+
+section .container a.active {
+    display: block;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1050;
+}
+
+.modal .modal-dialog {
+    max-width: 700px;
+    margin: auto;
+    height: 100%;
+}
+
+.modal .modal-dialog .modal-content {
+    background-color: #e7aa60;
+    position: relative;
+    width: 90%;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 0 auto;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.modal .modal-dialog .modal-content button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #ffffff;
+}
+
+.modal .modal-dialog .modal-content button[type="submit"] {
+    position: static;
+    font-size: 24px;
+    color: #df8415;
+    font-weight: 400;
+    font-family: "Merienda";
+    text-align: center;
+    background-color: #bae8f8;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    max-width: 200px;
+    margin: 0 auto;
+}
+
+.modal .modal-dialog .modal-content h1 {
+    margin: 0;
+    font-size: 38px;
+    color: #ffffff;
+    font-weight: 400;
+    font-family: "Merienda";
+    text-align: center;
+}
+
+.modal .modal-dialog .modal-content p {
+    margin: 0;
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: 400;
+    font-family: "Merienda";
+}
+
+.modal .modal-dialog .modal-content p:first-of-type {
+    padding-bottom: 15px;
+}
+
+.modal .modal-dialog .modal-content p:last-of-type {
+    padding-bottom: 20px;
+}
+
+.modal .modal-dialog .modal-content a {
+    font-size: 24px;
+    color: #df8415;
+    font-weight: 400;
+    font-family: "Merienda";
+    text-align: center;
+    background-color: #bae8f8;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin: 0 auto;
+}
+
+.modal .modal-dialog .modal-content form {
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.modal .modal-dialog .modal-content form input {
+    width: 100%;
+    height: 50px;
+    border: none;
+    background-color: #9ca510;
+    padding: 0 20px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px 5px rgba(0, 0, 0, 0.4);
+    margin-bottom: 30px;
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: 400;
+    font-family: "Merienda";
+}
+
+.modal .modal-dialog .modal-content form input::placeholder,
+.modal .modal-dialog .modal-content form input:focus,
+.modal .modal-dialog .modal-content form input:hover {
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: 400;
+    font-family: "Merienda";
+}
+
+.modal .modal-dialog .modal-content form span {
+    font-size: 24px;
+    color: red;
+    font-weight: 400;
+    font-family: "Merienda";
+}
+
+.modal .modal-dialog .modal-content img {
+    max-width: 200px;
+    margin: 0 auto;
+}

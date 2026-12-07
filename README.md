@@ -1,163 +1,163 @@
 # React Practice Projects
 
-Acest repository conține o colecție de aplicații practice dezvoltate cu **React și JavaScript**, având ca scop consolidarea conceptelor fundamentale și aprofundarea modului în care funcționează React în aplicații interactive.
+This repository contains a collection of practical applications built with **React and JavaScript**, designed to strengthen fundamental React concepts and develop a deeper understanding of how React works in interactive applications.
 
-Fiecare proiect abordează diferite concepte, de la gestionarea stării și manipularea listelor de date până la lucrul cu API-uri, formulare complexe, efecte secundare și interacțiunea cu browserul.
+Each project focuses on different concepts, ranging from state management and data manipulation to API integration, complex forms, side effects, and browser API interactions.
 
 ## 📚 Projects & Core Concepts
 
 ### 1. To Do List
 
-Aplicație pentru gestionarea activităților zilnice, cu posibilitatea de a adăuga, edita, șterge și marca activitățile ca finalizate.
+An application for managing daily tasks, allowing users to add, edit, delete, and mark tasks as completed.
 
-**Concepte principale:**
-- `useState` – gestionarea stării componentelor.
-- Props & Callback Props – comunicarea dintre componente.
-- Lifting State Up – centralizarea stării într-o componentă părinte.
-- Immutability – actualizarea datelor fără modificarea directă a stării.
+**Core Concepts:**
+- `useState` – managing component state.
+- Props & Callback Props – communication between components.
+- Lifting State Up – centralizing state in a parent component.
+- Immutability – updating data without directly mutating state.
 - Array Methods – `map()`, `filter()`.
-- Controlled Components – sincronizarea inputurilor cu React State.
-- Conditional Rendering – afișarea condiționată a componentelor.
-- `localStorage` – persistența datelor în browser.
+- Controlled Components – synchronizing input fields with React state.
+- Conditional Rendering – displaying components based on conditions.
+- `localStorage` – persisting data in the browser.
 - CRUD Operations – Create, Read, Update, Delete.
 
 ### 2. Recipes – Pagination & Load More
 
-Aplicație pentru explorarea rețetelor culinare, cu două modalități de încărcare a datelor: paginare clasică și încărcare progresivă prin butonul Load More.
+An application for browsing recipes, featuring two different data-loading approaches: traditional pagination and progressive loading through a Load More button.
 
-**Concepte principale:**
-- Fetch API – comunicarea cu servicii externe.
-- Async/Await & Promises – gestionarea operațiunilor asincrone.
-- `useEffect` – sincronizarea componentelor cu surse externe de date.
-- `useCallback` – memorarea referințelor funcțiilor.
-- `useMemo` – memorarea valorilor calculate.
-- `React.memo` – optimizarea randării componentelor.
-- React Router – navigare între pagini.
-- Route Loaders & `useLoaderData` – încărcarea datelor pentru rute.
-- URL Parameters – identificarea resurselor prin parametri dinamici.
-- Pagination – calcularea paginilor cu `limit` și `skip`.
-- Search & Sorting – filtrarea și sortarea datelor.
+**Core Concepts:**
+- Fetch API – communicating with external services.
+- Async/Await & Promises – handling asynchronous operations.
+- `useEffect` – synchronizing components with external data sources.
+- `useCallback` – memoizing function references.
+- `useMemo` – memoizing calculated values.
+- `React.memo` – optimizing component rendering.
+- React Router – navigation between pages.
+- Route Loaders & `useLoaderData` – loading data for routes.
+- URL Parameters – identifying resources through dynamic route parameters.
+- Pagination – calculating pages using `limit` and `skip`.
+- Search & Sorting – filtering and sorting data.
 
 ### 3. Quiz Application
 
-Aplicație interactivă de tip quiz, cu întrebări, răspunsuri multiple, cronometru, verificarea răspunsurilor și calcularea scorului.
+An interactive quiz application featuring multiple-choice questions, a countdown timer, answer validation, and score calculation.
 
-**Concepte principale:**
-- State Management – gestionarea răspunsurilor, scorului și progresului.
-- Derived State – calcularea valorilor pe baza stării existente.
-- State Transitions – gestionarea etapelor unui quiz.
-- `useEffect` – sincronizarea timerelor și a logicii aplicației.
-- `useCallback` – stabilizarea referințelor funcțiilor.
-- `setTimeout()` & `setInterval()` – gestionarea temporizărilor.
-- Cleanup Functions – eliminarea timerelor la dezactivarea efectelor.
-- Dynamic Rendering – afișarea feedbackului în funcție de răspuns.
+**Core Concepts:**
+- State Management – managing answers, scores, and progress.
+- Derived State – calculating values from existing state.
+- State Transitions – managing different quiz stages.
+- `useEffect` – synchronizing timers and application logic.
+- `useCallback` – stabilizing function references.
+- `setTimeout()` & `setInterval()` – handling timed operations.
+- Cleanup Functions – clearing timers when effects are no longer active.
+- Dynamic Rendering – displaying feedback based on user answers.
 - Array Methods – `map()`, `filter()`, `includes()`.
-- Randomization – amestecarea răspunsurilor.
+- Randomization – shuffling answer options.
 
 ### 4. Photos Filter
 
-Aplicație pentru afișarea și filtrarea fotografiilor preluate dintr-un API extern, grupate în funcție de album.
+An application for displaying and filtering photos fetched from an external API, organized by album.
 
-**Concepte principale:**
-- Fetch API – preluarea datelor de la un endpoint extern.
-- `useEffect` – încărcarea și sincronizarea datelor.
-- `Set` – eliminarea valorilor duplicate.
+**Core Concepts:**
+- Fetch API – retrieving data from an external endpoint.
+- `useEffect` – loading and synchronizing data.
+- `Set` – removing duplicate values.
 - Array Methods – `map()`, `filter()`.
-- Nested Arrays – lucrul cu structuri de date imbricate.
-- Spread Operator – copierea și actualizarea obiectelor.
-- Props – transmiterea datelor și funcțiilor între componente.
-- Dynamic Filtering – filtrarea conținutului în funcție de selecția utilizatorului.
-- Conditional Rendering – afișarea dinamică a rezultatelor.
+- Nested Arrays – working with nested data structures.
+- Spread Operator – copying and updating objects.
+- Props – passing data and functions between components.
+- Dynamic Filtering – filtering content based on user selection.
+- Conditional Rendering – displaying filtered results.
 
 ### 5. Tic-Tac-Toe
 
-Implementarea jocului X și 0, cu alternarea jucătorilor, detectarea câștigătorului, identificarea egalității și posibilitatea de restart.
+An implementation of the classic Tic-Tac-Toe game, featuring alternating players, winner detection, draw detection, and game restart functionality.
 
-**Concepte principale:**
-- `useState` – gestionarea tablei de joc și a jucătorului curent.
-- Derived State – calcularea câștigătorului și a egalității.
-- Immutability – actualizarea tablei fără mutarea directă a array-ului.
+**Core Concepts:**
+- `useState` – managing the game board and current player.
+- Derived State – calculating the winner and draw conditions.
+- Immutability – updating the game board without directly mutating arrays.
 - Array Methods – `map()`, `every()`.
-- Pure Functions – calcularea rezultatului jocului.
-- Conditional Rendering – afișarea stărilor jocului.
-- Guard Clauses – prevenirea mutărilor invalide.
-- `useEffect` – declanșarea notificărilor la schimbarea rezultatului.
+- Pure Functions – calculating game results.
+- Conditional Rendering – displaying different game states.
+- Guard Clauses – preventing invalid moves.
+- `useEffect` – triggering notifications when the game result changes.
 
 ### 6. Hangman
 
-Joc de tip Spânzurătoarea, în care utilizatorul trebuie să ghicească un cuvânt folosind tastatura virtuală sau tastatura fizică.
+A Hangman game where users must guess a hidden word using either the virtual keyboard or their physical keyboard.
 
-**Concepte principale:**
-- `useState` – gestionarea cuvântului, literelor și încercărilor.
-- `useEffect` – sincronizarea evenimentelor și notificărilor.
-- Event Listeners – gestionarea evenimentelor globale de la tastatură.
-- Cleanup Functions – eliminarea listenerelor la demontarea componentei.
+**Core Concepts:**
+- `useState` – managing the secret word, guessed letters, and remaining attempts.
+- `useEffect` – synchronizing events and notifications.
+- Event Listeners – handling global keyboard events.
+- Cleanup Functions – removing event listeners when components unmount.
 - Array Methods – `includes()`, `every()`.
-- Functional State Updates – actualizarea sigură a stării.
-- Random Selection – alegerea aleatorie a cuvintelor.
-- Conditional Rendering – afișarea stării jocului.
-- Event Handling – gestionarea interacțiunilor utilizatorului.
+- Functional State Updates – safely updating state.
+- Random Selection – selecting random words.
+- Conditional Rendering – displaying different game states.
+- Event Handling – managing user interactions.
 
 ### 7. Match Cards
 
-Joc de memorie în care utilizatorul trebuie să găsească perechi de cărți identice, cu niveluri progresive, cronometru, scor și salvarea progresului.
+A memory matching game where users must find identical card pairs, featuring progressive levels, a countdown timer, warnings, and saved progress.
 
-**Concepte principale:**
-- `useState` – gestionarea stării jocului și a progresului.
-- `useRef` – accesarea API-urilor browserului fără rerandare.
-- `useEffect` – gestionarea timerelor și a efectelor secundare.
-- `useCallback` – gestionarea referințelor funcțiilor.
-- `localStorage` – salvarea și restaurarea progresului.
-- React Portals – randarea modalelor în afara structurii DOM principale.
-- Controlled Forms – gestionarea formularelor.
-- Form Validation – validarea datelor introduse.
-- Fullscreen API – gestionarea modului fullscreen.
-- Audio API – controlul redării sunetelor.
+**Core Concepts:**
+- `useState` – managing game state and progress.
+- `useRef` – accessing browser APIs without triggering re-renders.
+- `useEffect` – managing timers and side effects.
+- `useCallback` – managing function references.
+- `localStorage` – saving and restoring progress.
+- React Portals – rendering modals outside the main DOM hierarchy.
+- Controlled Forms – managing form inputs.
+- Form Validation – validating user input.
+- Fullscreen API – managing fullscreen mode.
+- Audio API – controlling audio playback.
 - Array Methods – `map()`, `slice()`, `every()`.
-- UUID – identificarea unică a elementelor.
+- UUID – generating unique identifiers.
 
 ### 8. Clock Notifications
 
-Aplicație cu ceas analogic animat și sistem de notificări bazat pe activitățile programate de utilizator.
+An application featuring an animated analog clock and a notification system based on user-scheduled activities.
 
-**Concepte principale:**
-- `useRef` – accesarea directă a elementelor DOM.
-- `useEffect` – inițializarea ceasului și gestionarea efectelor secundare.
-- `setInterval()` & `clearInterval()` – actualizarea periodică a ceasului.
-- Date API – manipularea și formatarea datelor calendaristice.
-- DOM Manipulation – actualizarea transformărilor CSS pentru acele ceasului.
-- Event Handling – gestionarea interacțiunilor utilizatorului.
-- Controlled Forms – gestionarea datelor din formulare.
-- Form Validation – validarea câmpurilor.
+**Core Concepts:**
+- `useRef` – accessing DOM elements directly.
+- `useEffect` – initializing the clock and managing side effects.
+- `setInterval()` & `clearInterval()` – periodically updating the clock.
+- Date API – manipulating and formatting date values.
+- DOM Manipulation – updating CSS transforms for clock hands.
+- Event Handling – managing user interactions.
+- Controlled Forms – managing form data.
+- Form Validation – validating input fields.
 - Array Methods – `find()`, `map()`, `filter()`.
-- React Portals – afișarea modalelor.
-- CRUD Operations – gestionarea activităților.
+- React Portals – displaying modals.
+- CRUD Operations – managing scheduled activities.
 
 ### 9. Car Configurator
 
-Aplicație de configurare auto, construită sub forma unui wizard cu mai mulți pași, în care utilizatorul poate selecta marca, modelul, dotările și opțiunile mașinii, urmărind în timp real prețul total.
+A car configuration application built as a multi-step wizard, allowing users to select a brand, model, packages, and additional options while dynamically calculating the total price.
 
-**Concepte principale:**
-- Centralized State Management – gestionarea configurației într-o componentă principală.
-- Lifting State Up – sincronizarea datelor între pașii configuratorului.
-- Derived State – calcularea modelului selectat și a prețului total.
-- Dynamic Property Names – actualizarea dinamică a proprietăților unui obiect.
+**Core Concepts:**
+- Centralized State Management – managing the entire configuration in a parent component.
+- Lifting State Up – synchronizing data between wizard steps.
+- Derived State – calculating the selected model and total price.
+- Dynamic Property Names – dynamically updating object properties.
 - Array Methods – `map()`, `find()`, `filter()`, `reduce()`.
 - Object Methods – `Object.entries()`.
-- `Set` – extragerea categoriilor unice.
-- Controlled Components – gestionarea selecțiilor utilizatorului.
-- Conditional Rendering – afișarea dinamică a pașilor.
-- Form Validation – validarea selecțiilor obligatorii.
-- Multi-Step Forms – navigarea și validarea unui formular complex.
-- Component Composition – structurarea aplicației în componente reutilizabile.
+- `Set` – extracting unique categories.
+- Controlled Components – managing user selections.
+- Conditional Rendering – displaying different wizard steps.
+- Form Validation – validating required selections.
+- Multi-Step Forms – navigation and validation across multiple steps.
+- Component Composition – structuring applications with reusable components.
 
 ---
 
 ## 🧠 General React Concepts Covered
 
-Prin dezvoltarea acestor proiecte sunt exersate următoarele concepte fundamentale:
+Throughout these projects, the following fundamental concepts are explored and practiced:
 
-| Categorie | Concepte |
+| Category | Concepts |
 |---|---|
 | State Management | `useState`, `useRef`, Derived State, Functional Updates |
 | React Hooks | `useState`, `useEffect`, `useRef`, `useMemo`, `useCallback` |
@@ -173,8 +173,8 @@ Prin dezvoltarea acestor proiecte sunt exersate următoarele concepte fundamenta
 
 ## 🎯 Repository Purpose
 
-Scopul acestui repository este consolidarea cunoștințelor de JavaScript și React prin implementarea unor aplicații practice, fiecare având o logică și un set diferit de provocări.
+The purpose of this repository is to strengthen JavaScript and React knowledge through practical application development, with each project introducing a different set of concepts and implementation challenges.
 
-Proiectele reprezintă un parcurs progresiv de învățare, de la aplicații simple bazate pe CRUD până la aplicații interactive cu logică complexă, gestionarea efectelor secundare și structuri de componente mai avansate.
+These projects represent a progressive learning journey, starting with simple CRUD applications and moving towards more complex interactive applications involving state management, side effects, browser APIs, and advanced component structures.
 
-**Tehnologii utilizate:** React, JavaScript (JSX), HTML, CSS, React Router și diverse API-uri externe.
+**Technologies Used:** React, JavaScript (JSX), HTML, CSS, React Router, and various external APIs.
